@@ -31,4 +31,4 @@ The project aims to provide a fun, interactive and personal alternative to tradi
 
 ## Screenshot
 
-![Digital Christmas Tree](Screenshot 2026-12-22 004048.png)
+![Digital Christmas Tree](Screenshot%202026-12-22%20004048.png)
