@@ -19,7 +19,9 @@
 
         <p id="counter">0 messages!</p>
 
-        <img id= "tree" src="tree.png" alt="my christmas tree! :D">
+        <div id="tree">
+        <img id="treeImage" src="tree.png" alt="my christmas tree! :D">
+        </div>
         <p id="helper" hidden>click the tree where you want your gift!</p>
 
         <dialog id="writeBox">
@@ -34,7 +36,7 @@
             </div>
 
             <label for="nameInput">your name</label>
-            <input id="nameInput" type="text" maxlength="40" required>
+           <input id="nameInput" type="text" maxlength="40" placeholder="anonymous?">
             
             <label for="messageInput">your message</label>
             <textarea id="messageInput" maxlength="400" rows="4" required></textarea>

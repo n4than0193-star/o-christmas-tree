@@ -1,5 +1,4 @@
-@import url('https://googleapis.com');
-
+@import url('https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@400..700&family=Silkscreen:wght@400;700&display=swap');
 * {
     box-sizing: border-box;
 }
@@ -38,29 +37,34 @@ button.outline {
 
 #tree {
     position: relative;
-    width: fit-content;
-    margin: 16px auto;
-}
- 
-#treeImage {
-    display: block;
     width: 300px;
     max-width: 80vw;
-    height: auto;
+    margin: 16px auto;
 }
 
-#tree.placing {
-    outline: 3px dashed gold;
+#treeImage {
+    display: block;
+    width: 100%;
+    height: auto;
+    margin: 0;
 }
 
 .gift {
     position: absolute;
-    width: 10%;
+    width: 15%;
+    height: auto;
+    margin: 0;
     transform: translate(-50%, -50%);
+    cursor: pointer;
+    z-index: 5;
 }
- 
+
 .gift:hover {
     transform: translate(-50%, -50%) scale(1.2);
+}
+
+#tree.placing {
+    outline: 3px dashed gold;
 }
  
 #tree.placing .gift {
@@ -104,6 +108,11 @@ img {
 #picker input:checked + img {
     border-color: gold;
     background: rgba(255, 215, 0, 0.15);
+}
+
+#picker input:focus-visible + img {
+    outline: 3px dashed gold;
+    outline-offset: 3px;
 }
 
 dialog {
@@ -163,7 +172,10 @@ textarea {
     background: #000b1a;
     border: 3px dashed gold;
     padding: 16px;
-    margin: 16px 0;
+    margin: auto;
+    width: 90%;
+    max-width: 400px;
+    text-align: center;
 }
 
 #readMessage {

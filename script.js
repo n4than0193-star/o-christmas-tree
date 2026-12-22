@@ -103,7 +103,7 @@ form.addEventListener("submit", function (event) {
     const picture = form.querySelector("input[name='gift']:checked").value;
  
     giftlist.push({
-        name: nameInput.value.trim(),
+        name: nameInput.value.trim() || "anonymous",
         message: messageInput.value.trim(),
         picture: picture,
         x: tapX,
